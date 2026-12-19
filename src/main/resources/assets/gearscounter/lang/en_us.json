@@ -1,0 +1,15 @@
+{
+  "key.category.gearscounter.main": "GearsCounter",
+  "key.gearscounter.use_wind_charge": "Use 1 wind charge",
+  "key.gearscounter.use_ender_pearl": "Use 1 ender pearl",
+  "key.gearscounter.use_both": "Use 1 wind charge and 1 ender pearl",
+  "key.gearscounter.reset": "Reset counters to kit defaults",
+  "gearscounter.config.title": "GearsCounter settings",
+  "gearscounter.config.inventory_mode": "Inventory mode",
+  "gearscounter.config.hud_background": "HUD background",
+  "gearscounter.config.hud_scale": "HUD scale",
+  "gearscounter.config.hud_x": "HUD X position (%)",
+  "gearscounter.config.hud_y": "HUD Y position (%)",
+  "gearscounter.config.default_wind_charges": "Default WC",
+  "gearscounter.config.default_ender_pearls": "Default pearls"
+}

@@ -1,0 +1,15 @@
+{
+  "key.category.gearscounter.main": "GearsCounter",
+  "key.gearscounter.use_wind_charge": "Тратить 1 виндчарж",
+  "key.gearscounter.use_ender_pearl": "Тратить 1 перл",
+  "key.gearscounter.use_both": "Тратить 1 виндчарж и 1 перл",
+  "key.gearscounter.reset": "Сбросить счётчики к kit по умолчанию",
+  "gearscounter.config.title": "Настройки GearsCounter",
+  "gearscounter.config.inventory_mode": "Режим инвентаря",
+  "gearscounter.config.hud_background": "Фон HUD",
+  "gearscounter.config.hud_scale": "Размер HUD",
+  "gearscounter.config.hud_x": "Положение HUD по X (%)",
+  "gearscounter.config.hud_y": "Положение HUD по Y (%)",
+  "gearscounter.config.default_wind_charges": "ВЧ по умолчанию",
+  "gearscounter.config.default_ender_pearls": "Перлы по умолчанию"
+}
